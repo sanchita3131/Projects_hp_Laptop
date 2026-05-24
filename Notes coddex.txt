@@ -1,0 +1,11 @@
+random.list_name is used for getting random outputs of the elements existing in the list...(import random)
+capitalized_suffixes=list(map(capitalize_suffix,suffixes))
+
+The underscore _ is a convention in Python. 
+It means:
+"I need to repeat this action n times, but I don’t care about the loop variable."
+
+LOGIC FOR CHECKING PALINDROME:::
+s="hello"
+r=s[::-1]
+print(r)
